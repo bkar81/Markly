@@ -2,7 +2,7 @@
   "name": "Markly - Markdown editor",
   "short_name": "Markly",
   "description": "Offline Markdown editor and live viewer",
-  "id": "./",
+  "id": "/Markly/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
