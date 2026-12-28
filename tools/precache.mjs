@@ -6,5 +6,5 @@ const files = [];
 (function walk(d) { for (const n of fs.readdirSync(path.join(root, d))) { const p = d ? d + '/' + n : n; if (skip.test(p) || n.startsWith('.')) continue; fs.statSync(path.join(root, p)).isDirectory() ? walk(p) : files.push(p); } })('');
 const core = ['./', ...files.filter(f => !f.startsWith('lib/') || /^lib\/(core\.js|fonts\/fonts\.css|hljs\/github(-dark)?\.css)$/.test(f))];
 const lazy = files.filter(f => !core.includes(f));
-fs.writeFileSync(path.join(root, 'precache.json'), JSON.stringify({ version: '1.0.0', core, lazy }, null, 1));
+fs.writeFileSync(path.join(root, 'precache.json'), JSON.stringify({ version: '1.0.1', core, lazy }, null, 1));
 console.log('core', core.length, 'lazy', lazy.length);

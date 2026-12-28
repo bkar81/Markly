@@ -721,7 +721,7 @@
     const rows = lic.map(l => `<tr><td><b>${esc(l.name)}</b> ${esc(l.version || '')}</td><td>${esc(l.license || '')}</td></tr>`).join('');
     UI.modal({
       title: 'About Markly', wide: true,
-      body: `<div class="about-top"><img src="icons/icon-192.png" alt=""><div><h2 style="margin:0">Markly</h2><div class="muted">Version ${D.version} · Offline Markdown editor and viewer</div><div style="margin-top:6px">By <b>BYK</b></div></div></div>
+      body: `<div class="about-top"><img src="icons/icon.svg" alt=""><div><h2 style="margin:0">Markly</h2><div class="muted">Version ${D.version} · Offline Markdown editor and viewer</div><div style="margin-top:6px">By <b>BYK</b></div></div></div>
       <p>© ${new Date().getFullYear()} BYK. All Rights Reserved.</p>
       <p class="muted">For permission to reuse or share this app, contact <a href="mailto:bkar.dev@gmail.com">bkar.dev@gmail.com</a>.</p>
       <p class="muted">Everything you write stays on this device. Markly works without internet once it has opened one time.</p>

@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="-21 -3 1278 1278" role="img" aria-labelledby="title desc">
+  <title id="title">Markly — Markdown editor icon</title>
+  <desc id="desc">Glossy sapphire blue rounded app icon, a white folded Markdown document with a blue pencil and raised Markly lettering. Fully vector artwork on a transparent canvas.</desc>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#28e6ff"/><stop offset=".16" stop-color="#019dff"/><stop offset=".39" stop-color="#0861ca"/><stop offset=".78" stop-color="#0342ad"/><stop offset="1" stop-color="#079bff"/>
+    </linearGradient>
+    <linearGradient id="shell" x1=".12" y1="0" x2=".9" y2="1">
+      <stop stop-color="#009cf7"/><stop offset=".34" stop-color="#0054c3"/><stop offset=".68" stop-color="#05236c"/><stop offset="1" stop-color="#001646"/>
+    </linearGradient>
+    <radialGradient id="skySheen" cx=".22" cy=".04" r=".9">
+      <stop stop-color="#22bfff" stop-opacity=".92"/><stop offset=".46" stop-color="#006fff" stop-opacity=".35"/><stop offset="1" stop-color="#0037b1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a4fcff"/><stop offset=".22" stop-color="#00d7ff"/><stop offset=".54" stop-color="#0574ec" stop-opacity=".2"/><stop offset="1" stop-color="#009cfe"/>
+    </linearGradient>
+    <linearGradient id="page" x1=".14" y1=".02" x2=".83" y2="1">
+      <stop stop-color="#edf3ff"/><stop offset=".38" stop-color="#fbfcff"/><stop offset=".68" stop-color="#e0eaff"/><stop offset="1" stop-color="#8ca9d7"/>
+    </linearGradient>
+    <linearGradient id="paperEdge" x1="0" y1=".3" x2="1" y2=".6">
+      <stop stop-color="#fff"/><stop offset=".35" stop-color="#fff"/><stop offset=".8" stop-color="#d0ddf1"/><stop offset="1" stop-color="#8ba4cf"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="798" y1="251" x2="882" y2="178">
+      <stop stop-color="#f9fbff"/><stop offset=".42" stop-color="#e9efff"/><stop offset=".75" stop-color="#c1cbe8"/><stop offset="1" stop-color="#7889b2"/>
+    </linearGradient>
+    <radialGradient id="foldShade" gradientUnits="userSpaceOnUse" cx="873" cy="299" r="124" gradientTransform="matrix(1 0 0 .7 0 90)">
+      <stop stop-color="#142548" stop-opacity=".72"/><stop offset=".55" stop-color="#526b9a" stop-opacity=".47"/><stop offset="1" stop-color="#7896cc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo" x1=".12" y1="0" x2=".65" y2="1">
+      <stop stop-color="#28334e"/><stop offset=".44" stop-color="#111d35"/><stop offset="1" stop-color="#081329"/>
+    </linearGradient>
+    <linearGradient id="white" x1=".15" y1="0" x2=".78" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".59" stop-color="#fafbfe"/><stop offset="1" stop-color="#e0e8f7"/>
+    </linearGradient>
+    <linearGradient id="heavierInk" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#5879b4"/><stop offset="1" stop-color="#283f79"/>
+    </linearGradient>
+    <linearGradient id="lighterInk" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9db5dd"/><stop offset=".7" stop-color="#829ecb"/><stop offset="1" stop-color="#7994c1"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9028e8"/><stop offset="1" stop-color="#4a13bd"/>
+    </linearGradient>
+    <linearGradient id="photo" x1=".05" y1="0" x2=".9" y2="1">
+      <stop stop-color="#20b2ff"/><stop offset=".5" stop-color="#0879f3"/><stop offset="1" stop-color="#1456cd"/>
+    </linearGradient>
+    <linearGradient id="snow" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#a9def9"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1=".2" y1="0" x2=".6" y2="1">
+      <stop stop-color="#04a1db"/><stop offset="1" stop-color="#006490"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff06a"/><stop offset=".4" stop-color="#ffcc16"/><stop offset="1" stop-color="#ffab00"/>
+    </linearGradient>
+    <linearGradient id="codeTile" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#bacddd"/><stop offset="1" stop-color="#8daac7"/>
+    </linearGradient>
+    <linearGradient id="eraser" gradientUnits="userSpaceOnUse" x1="930" y1="430" x2="1045" y2="495">
+      <stop stop-color="#ffdd9b"/><stop offset=".17" stop-color="#ffb35a"/><stop offset=".4" stop-color="#ff9c20"/><stop offset=".73" stop-color="#f87602"/><stop offset=".95" stop-color="#bc3900"/><stop offset="1" stop-color="#ffab36"/>
+    </linearGradient>
+    <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="888" y1="485" x2="1007" y2="550">
+      <stop stop-color="#8195b0"/><stop offset=".16" stop-color="#edf5ff"/><stop offset=".26" stop-color="#fff"/><stop offset=".43" stop-color="#acb8cf"/><stop offset=".64" stop-color="#536581"/><stop offset=".82" stop-color="#bac7df"/><stop offset="1" stop-color="#374869"/>
+    </linearGradient>
+    <linearGradient id="pencil" gradientUnits="userSpaceOnUse" x1="781" y1="714" x2="876" y2="768">
+      <stop stop-color="#54ecff"/><stop offset=".1" stop-color="#00cffa"/><stop offset=".58" stop-color="#009def"/><stop offset=".64" stop-color="#0068f2"/><stop offset=".98" stop-color="#0030ae"/><stop offset="1" stop-color="#206cf0"/>
+    </linearGradient>
+    <linearGradient id="wood" gradientUnits="userSpaceOnUse" x1="761" y1="771" x2="850" y2="815">
+      <stop stop-color="#ffe9a5"/><stop offset=".21" stop-color="#ffe081"/><stop offset=".42" stop-color="#ffcc57"/><stop offset=".73" stop-color="#e6a43a"/><stop offset="1" stop-color="#b27023"/>
+    </linearGradient>
+    <linearGradient id="lead" gradientUnits="userSpaceOnUse" x1="757" y1="827" x2="792" y2="845">
+      <stop stop-color="#9db2cb"/><stop offset=".24" stop-color="#253449"/><stop offset=".5" stop-color="#030a1c"/><stop offset="1" stop-color="#12284a"/>
+    </linearGradient>
+    <linearGradient id="panel" x1=".14" y1="0" x2=".8" y2="1">
+      <stop stop-color="#0658d1"/><stop offset=".12" stop-color="#05348b"/><stop offset=".51" stop-color="#001a54"/><stop offset=".84" stop-color="#031948"/><stop offset="1" stop-color="#0043ac"/>
+    </linearGradient>
+    <radialGradient id="panelGlow" cx=".48" cy=".43" r=".69">
+      <stop stop-color="#020f2d"/><stop offset=".72" stop-color="#001b54" stop-opacity=".45"/><stop offset="1" stop-color="#1268f4" stop-opacity=".1"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#78ffff"/><stop offset=".32" stop-color="#08d6ff"/><stop offset="1" stop-color="#00a6f5"/>
+    </linearGradient>
+    <filter id="pageShadow" x="-.2" y="-.2" width="1.5" height="1.5" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="soft" x="-.25" y="-.3" width="1.5" height="1.6" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="wordShadow" x="-.15" y="-.25" width="1.3" height="1.5" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8"/></filter>
+    <path id="body" d="M413 83H838C1005 83 1123 210 1129 388L1122 843C1122 1029 1015 1186 839 1186H412C229 1186 104 1050 104 870V407C104 232 229 83 413 83Z"/>
+    <clipPath id="bodyClip"><use xlink:href="#body"/></clipPath>
+    <path id="paperShape" d="M218 947 272 235Q278 161 344 145L735 107C773 103 789 110 810 131L954 274Q977 296 972 328L962 916Z"/>
+    <clipPath id="paperClip"><use xlink:href="#paperShape"/></clipPath>
+    <path id="markPanel" d="M151 966C198 892 289 866 436 862 594 855 773 858 918 878 1015 891 1077 951 1081 989 1032 1107 949 1183 835 1183H391C284 1183 198 1120 151 966Z"/>
+    <clipPath id="photoClip"><path d="M665 450 862 443Q883 442 882 465L876 595Q875 616 855 617H654Q633 617 634 597L642 469Q643 451 665 450Z"/></clipPath>
+    <g id="words" fill-rule="evenodd">
+      <!-- Custom outlined lettering, independent of installed fonts. -->
+      <path d="M287 1068 306 932Q308 916 321 916H340Q348 916 354 928L386 1002 428 927Q434 915 446 915H463Q476 915 475 930L467 1062Q466 1072 454 1072H434Q423 1072 424 1060L430 986 396 1045Q390 1055 380 1053 371 1053 367 1045L337 985 330 1067Q329 1077 319 1079L299 1082Q285 1083 287 1068Z"/>
+      <path d="M489 978Q482 969 492 961 514 950 539 950C573 950 588 966 587 996L586 1059Q586 1069 574 1069H562Q552 1069 552 1058C543 1069 529 1073 515 1072 492 1071 479 1056 479 1035 479 1007 504 994 552 998 551 984 545 978 532 978 519 978 510 982 501 987Q493 991 489 978ZM552 1017C531 1015 512 1020 513 1034Q513 1044 527 1044 542 1044 552 1031Z"/>
+      <path d="M600 963Q600 951 612 950H624Q635 950 636 962C644 951 655 947 664 947Q670 947 670 958V970Q669 981 659 981C640 982 635 992 635 1010V1058Q635 1068 624 1068H611Q601 1068 601 1058Z"/>
+      <path d="M680 916Q680 903 691 903H702Q714 903 714 914L714 995 744 955Q749 948 758 948H776Q787 948 781 958L744 1003 785 1058Q792 1069 779 1069H759Q751 1069 745 1061L714 1018V1058Q714 1068 703 1068H692Q682 1068 682 1057Z"/>
+      <path d="M793 916Q793 904 804 904H816Q826 904 826 915V1031Q826 1041 836 1040 849 1038 848 1050L846 1062Q844 1072 830 1072 793 1073 794 1035Z"/>
+      <path d="M840 962Q834 950 847 949H864Q873 949 877 960L898 1021 921 959Q925 947 936 947H951Q965 947 960 960L917 1076C903 1116 878 1135 852 1135 834 1136 819 1132 811 1126Q806 1122 809 1114L815 1100Q819 1092 829 1095 850 1101 860 1089 871 1077 878 1061Z"/>
+    </g>
+  </defs>
+  <g>
+    <!-- Blue enamel housing and continuous beveled edge. -->
+    <use xlink:href="#body" fill="url(#rim)" stroke="#087bdf" stroke-width="4"/>
+    <path d="M413 92H839C1000 92 1117 222 1118 389L1114 844C1113 1024 1009 1177 839 1177H412C235 1177 114 1046 114 870V407C114 237 235 92 413 92Z" fill="url(#shell)" stroke="url(#rimLight)" stroke-width="5"/>
+    <path d="M414 104H835C989 104 1104 230 1104 389L1102 850C1101 1018 995 1160 838 1160H415C252 1160 132 1037 132 866V410C132 251 252 104 414 104Z" fill="url(#skySheen)"/>
+    <path d="M130 431 130 410C130 243 253 99 411 98H839C943 98 1029 150 1078 236" fill="none" stroke="#17c7ff" stroke-opacity=".62" stroke-width="9" stroke-linecap="round"/>
+    <path d="M129 405C132 242 252 91 407 91H837" fill="none" stroke="#84faff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    <path d="M114 855C114 1034 230 1176 411 1176H837C1004 1176 1117 1027 1118 854" fill="none" stroke="#0864ed" stroke-width="8" opacity=".85"/>
+    <g clip-path="url(#bodyClip)">
+      <use xlink:href="#paperShape" fill="#00163f" opacity=".78" transform="translate(14 18)" filter="url(#pageShadow)"/>
+      <!-- Document with curved top-left corner and folded top-right corner. -->
+      <use xlink:href="#paperShape" fill="url(#page)" stroke="url(#paperEdge)" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M225 921 280 238Q285 170 345 155L736 116" fill="none" stroke="#fff" stroke-width="7" stroke-opacity=".85" stroke-linecap="round"/>
+      <g clip-path="url(#paperClip)">
+        <ellipse cx="872" cy="311" rx="128" ry="99" fill="url(#foldShade)"/>
+        <path d="M766 121C793 145 788 195 795 253Q799 300 837 303L921 302Q965 302 975 327L986 284 808 126Z" fill="#334b80" opacity=".35" filter="url(#soft)" transform="translate(2 17)"/>
+      </g>
+      <path d="M755 107Q789 105 812 131L955 274Q976 294 971 326 964 301 931 300L845 300Q798 300 795 258L790 167Q787 116 755 107Z" fill="url(#fold)" stroke="#f6f8ff" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M762 110Q788 118 791 167L799 254Q802 296 846 297H926Q965 297 970 316" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="4" stroke-linecap="round"/>
+      <!-- Markdown logo tile. -->
+      <path d="M399 206 709 176Q751 174 751 222L750 359Q749 404 708 407L376 424Q335 425 339 381L350 260Q353 211 399 206Z" fill="#152950" opacity=".25" filter="url(#soft)" transform="translate(2 11)"/>
+      <path d="M399 206 709 176Q751 174 751 222L750 359Q749 404 708 407L376 424Q335 425 339 381L350 260Q353 211 399 206Z" fill="url(#logo)" stroke="#edf3ff" stroke-width="2.5"/>
+      <g fill="#010919" opacity=".88" transform="translate(3 6)" filter="url(#soft)">
+        <path d="M389 379 398 254Q399 242 412 242L438 240Q446 239 452 248L491 298 537 236Q542 230 550 229L580 226Q591 225 590 239L584 369Q583 382 572 383H545Q534 383 536 370L540 303 498 360Q487 374 479 362L440 310 436 379Q435 389 424 390L400 392Q387 393 389 379Z"/>
+        <path d="M656 239Q656 231 665 230L681 229Q691 229 690 239L685 306 710 304Q724 305 717 317L673 369Q666 378 659 370L621 324Q611 311 626 309L650 308Z"/>
+      </g>
+      <g fill="url(#white)" stroke="#fff" stroke-width="1.4" stroke-linejoin="round">
+        <path d="M389 379 398 254Q399 242 412 242L438 240Q446 239 452 248L491 298 537 236Q542 230 550 229L580 226Q591 225 590 239L584 369Q583 382 572 383H545Q534 383 536 370L540 303 498 360Q487 374 479 362L440 310 436 379Q435 389 424 390L400 392Q387 393 389 379Z"/>
+        <path d="M656 239Q656 231 665 230L681 229Q691 229 690 239L685 306 710 304Q724 305 717 317L673 369Q666 378 659 370L621 324Q611 311 626 309L650 308Z"/>
+      </g>
+      <!-- Markdown headings and horizontal lines. -->
+      <g fill="none" stroke="url(#purple)" stroke-width="10.5" stroke-linecap="round">
+        <path d="M333 456 312 507M357 454 336 506M317 471 366 470M309 491 359 490"/>
+        <path d="M316 554 302 593M329 554 315 591M303 565 337 564M298 580 333 579"/>
+        <path d="M357 554 343 593M370 554 356 591M344 565 377 564M339 580 373 579"/>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-width="19">
+        <path d="M400 475 597 467M401 566 592 560M383 660 542 656" stroke="url(#heavierInk)"/>
+        <path d="M397 515 541 510M395 604 554 601M377 698 482 696" stroke="url(#lighterInk)"/>
+      </g>
+      <!-- Image block. -->
+      <g clip-path="url(#photoClip)">
+        <path d="M665 450 862 443Q883 442 882 465L876 595Q875 616 855 617H654Q633 617 634 597L642 469Q643 451 665 450Z" fill="url(#photo)"/>
+        <circle cx="794" cy="493" r="25.5" fill="url(#sun)"/>
+        <path d="M630 582 704 508Q714 498 724 509L766 565Q774 574 782 565L811 533Q820 524 831 536L883 590V624H630Z" fill="url(#snow)"/>
+        <path d="M636 615 701 553Q707 545 717 553L781 601 816 569Q822 564 828 568L882 616V624H634Z" fill="url(#mountain)"/>
+      </g>
+      <path d="M665 450 862 443Q883 442 882 465L876 595Q875 616 855 617H654Q633 617 634 597L642 469Q643 451 665 450Z" fill="none" stroke="#f2f9ff" stroke-width="2"/>
+      <!-- Task checkboxes. -->
+      <g fill="#edf5ff" stroke="#365d96" stroke-width="6.5" stroke-linejoin="round">
+        <path d="M305 639 345 638Q355 638 353 649L349 682Q347 694 337 694H300Q288 693 290 682L295 650Q296 640 305 639Z"/>
+        <path d="M296 718H334Q344 718 342 729L338 755Q337 766 327 766H292Q280 766 283 754L287 728Q289 718 296 718Z"/>
+      </g>
+      <path d="M304 667 315 679 347 646" fill="none" stroke="#02bf55" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Code block and table. -->
+      <path d="M378 731H540Q560 731 558 749L554 808Q553 825 536 826H371Q353 826 354 809L360 750Q362 731 378 731Z" fill="url(#codeTile)" stroke="#f3f8ff" stroke-width="1.5"/>
+      <g stroke="#132b4e" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M428 761 397 781 421 801M476 750 440 810M490 766 510 783 483 803"/>
+      </g>
+      <g fill="none" stroke="#38578f" stroke-width="9" stroke-linejoin="round">
+        <path d="M609 656H810Q818 656 818 665V765Q818 776 807 776H607Q594 776 595 765L597 669Q597 656 609 656Z"/>
+        <path d="M598 696H816M596 736H816M688 657 686 776M766 657 765 776"/>
+      </g>
+      <g stroke="url(#lighterInk)" stroke-width="17" stroke-linecap="round">
+        <path d="M286 806H327M286 834H327M592 818H704"/>
+      </g>
+      <!-- Pencil: shadow, orange eraser, reflective metal ferrule, lacquered
+           hexagonal body, carved wood and graphite point. -->
+      <path d="M763 853 773 716 924 439 952 394Q978 360 1016 387 1077 420 1063 452L1027 507 873 772 790 849Q770 869 763 853Z" fill="#1c396b" opacity=".63" filter="url(#pageShadow)" transform="translate(18 19)"/>
+      <path d="M923 442 950 399Q969 362 1010 381 1042 392 1059 422 1071 442 1056 467L1027 507Q998 466 923 442Z" fill="url(#eraser)" stroke="#e88621" stroke-width="2"/>
+      <path d="M926 439 953 398Q970 368 1005 379 1036 390 1051 408" fill="none" stroke="#fff1c9" stroke-width="4.5" stroke-linecap="round" opacity=".95"/>
+      <path d="M918 441Q930 437 947 443 993 457 1024 498L1000 555Q979 526 888 496Z" fill="url(#metal)" stroke="#a6b9d6" stroke-width="2"/>
+      <path d="M919 441Q968 438 1025 499" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".9"/>
+      <path d="M889 493Q946 498 1000 554L872 772Q851 779 838 755 820 734 800 742 779 740 764 721Z" fill="url(#pencil)" stroke="#0862c5" stroke-width="1.8"/>
+      <path d="M891 493Q905 494 920 500L790 723Q786 733 773 726L765 720Z" fill="#54eaff" opacity=".66"/>
+      <path d="M920 501Q942 507 961 520L837 749Q822 732 804 737L788 733Z" fill="#0abaf5" opacity=".5"/>
+      <path d="M961 520Q980 530 997 552L872 771Q862 772 850 756 844 748 840 745Z" fill="#073bd7" opacity=".8"/>
+      <path d="M977 532 849 755" fill="none" stroke="#2c81ff" stroke-opacity=".67" stroke-width="2"/>
+      <path d="M765 721Q779 702 795 722 810 742 830 735 843 730 851 748L872 772 793 840Q778 854 765 855L756 837Z" fill="url(#wood)" stroke="#ffdc7d" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M765 721Q779 705 793 720 795 722 800 729L766 815Z" fill="#fff2b7" opacity=".57"/>
+      <path d="M830 735Q840 734 846 742L784 827 775 823Z" fill="#e8b85e" opacity=".6"/>
+      <path d="M759 814Q777 813 793 838L781 853Q774 863 764 857 753 850 756 838Z" fill="url(#lead)" stroke="#243653" stroke-width="1.5"/>
+      <path d="M762 820 758 843Q759 851 764 852" fill="none" stroke="#dcefff" stroke-width="2.2" stroke-opacity=".55" stroke-linecap="round"/>
+      <!-- Raised blue nameplate below the document. -->
+      <use xlink:href="#markPanel" fill="#02214f" opacity=".75" transform="translate(1 -6)" filter="url(#soft)"/>
+      <use xlink:href="#markPanel" fill="url(#panel)"/>
+      <use xlink:href="#markPanel" fill="url(#panelGlow)"/>
+      <path d="M152 966C198 892 290 866 436 862 594 855 773 858 918 878 1015 891 1070 951 1081 989" fill="none" stroke="#007cff" stroke-width="12" stroke-linecap="round"/>
+      <path d="M154 964C202 895 292 869 436 864 594 857 773 861 918 880 1000 890 1054 933 1081 989" fill="none" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M193 920C253 873 348 864 441 861 587 855 758 860 876 874" fill="none" stroke="#adffff" stroke-width="2.5" opacity=".8" stroke-linecap="round"/>
+      <use xlink:href="#words" fill="#020817" opacity=".95" transform="translate(3 9)" filter="url(#wordShadow)"/>
+      <use xlink:href="#words" fill="#7386b5" transform="translate(1 3.5)"/>
+      <use xlink:href="#words" fill="url(#white)" stroke="#fdfdff" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M380 1126Q555 1081 777 1099" stroke="#000c32" stroke-width="27" stroke-linecap="round" fill="none" opacity=".8" filter="url(#wordShadow)"/>
+      <path d="M380 1123Q555 1078 777 1097" stroke="#009ce8" stroke-width="28" stroke-linecap="round" fill="none"/>
+      <path d="M380 1121Q555 1077 777 1095" stroke="url(#cyan)" stroke-width="24" stroke-linecap="round" fill="none"/>
+      <path d="M380 1111Q559 1070 774 1086" stroke="#82faff" stroke-width="2.5" opacity=".72" stroke-linecap="round" fill="none"/>
+    </g>
+    <path d="M153 974C207 1099 284 1178 412 1178H839C1004 1178 1117 1027 1118 854" fill="none" stroke="#0782ff" stroke-opacity=".53" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
