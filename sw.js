@@ -1,5 +1,5 @@
 /* Markly service worker: keeps the whole app on the device for offline use. (c) BYK. All Rights Reserved. */
-const VERSION = 'markly-1.0.2';
+const VERSION = 'markly-1.0.3';
 const INBOX = 'markly-inbox';
 
 self.addEventListener('install', event => {

@@ -55,7 +55,7 @@
       return { el: wrap, body: b, close };
     },
     confirm(title, msg, okLabel = 'OK', danger) {
-      return new Promise(res => UI.modal({ title, body: `<p>${esc(msg)}</p>`, onClose: v => res(!!v), buttons: [{ label: 'Cancel', value: false }, { label: okLabel, cls: danger ? 'pri danger' : 'pri', value: true }] }));
+      return new Promise(res => UI.modal({ title, body: `<p>${esc(msg)}</p>`, onClose: v => res(!!v), buttons: [{ label: 'Cancel', value: false }, { label: okLabel, cls: 'pri', value: true }] }));
     },
     prompt(title, label, value = '') {
       return new Promise(res => {

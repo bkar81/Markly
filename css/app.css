@@ -2,7 +2,8 @@
 :root{
   --pri:#1565d8; --pri-2:#0d47be; --pri-soft:#e3edff;
   --bg:#f4f6fb; --panel:#ffffff; --panel-2:#f8f9fc; --line:#dde2ec; --txt:#1c2333; --txt-2:#5b6478; --hover:#eef2f9;
-  --danger:#d93838; --ok:#1d9a5b;
+  --danger:#c62828; --ok:#0e6b3d;
+  --pri-fill:#1565d8; --pri-fill-2:#0d47be; --on-pri:#ffffff; --pri-text:#0d47be;
   --shadow:0 8px 30px rgba(15,30,70,.18);
   --ui-font:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Tamil",sans-serif;
   --ed-font:"JetBrains Mono",ui-monospace,Consolas,monospace; --ed-size:15px;
@@ -11,6 +12,8 @@
 }
 [data-app-theme=dark]{
   --pri:#5b9cff; --pri-2:#3b82f6; --pri-soft:#1c2d4d;
+  --danger:#ff8a80; --ok:#4cd68f;
+  --pri-fill:#2563eb; --pri-fill-2:#1d4ed8; --on-pri:#ffffff; --pri-text:#8ab4ff;
   --bg:#0f141c; --panel:#161c26; --panel-2:#1b2230; --line:#2a3344; --txt:#e3e8f2; --txt-2:#98a3b8; --hover:#222b3b;
   --shadow:0 8px 30px rgba(0,0,0,.5);
   color-scheme:dark;
@@ -29,11 +32,11 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ib{border:0;background:transparent;width:38px;height:38px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--txt);flex:none}
 .ib:hover{background:var(--hover)}
 .ib:active{background:var(--pri-soft)}
-.ib.on{background:var(--pri-soft);color:var(--pri)}
+.ib.on{background:var(--pri-soft);color:var(--pri-text)}
 #tabs{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0;align-items:center;height:100%}
 #tabs::-webkit-scrollbar{display:none}
 .tab{display:flex;align-items:center;gap:4px;max-width:200px;min-width:0;padding:0 4px 0 10px;height:34px;border-radius:9px;background:var(--panel-2);border:1px solid var(--line);cursor:pointer;flex:none;user-select:none}
-.tab.active{background:var(--pri-soft);border-color:var(--pri);color:var(--pri)}
+.tab.active{background:var(--pri-soft);border-color:var(--pri);color:var(--pri-text)}
 .tab .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
 .tab .x{border:0;background:transparent;width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:inherit;opacity:.65}
 .tab .x:hover{background:var(--hover);opacity:1}
@@ -42,7 +45,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .tab.dirty .dot{display:block}
 .seg{display:flex;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:2px;flex:none}
 .seg button{border:0;background:transparent;height:32px;padding:0 9px;border-radius:8px;display:flex;align-items:center;gap:5px;cursor:pointer;color:var(--txt-2)}
-.seg button.on{background:var(--panel);color:var(--pri);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.seg button.on{background:var(--panel);color:var(--pri-text);box-shadow:0 1px 3px rgba(0,0,0,.15)}
 .seg button span{font-size:13px}
 .desk-actions{display:flex}
 
@@ -69,7 +72,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 #statusbar{height:var(--st-h);display:flex;align-items:center;gap:14px;padding:0 10px;padding-bottom:env(safe-area-inset-bottom);font-size:12px;color:var(--txt-2);background:var(--panel);border-top:1px solid var(--line);flex:none;white-space:nowrap;overflow:hidden}
 #statusbar .grow{flex:1}
 .chk{display:inline-flex;align-items:center;gap:5px;cursor:pointer}
-#stSaved.saving{color:var(--pri)}
+#stSaved.saving{color:var(--pri-text)}
 
 /* drawer menu */
 .drawer{position:fixed;inset:0;background:rgba(10,15,30,.38);z-index:50;opacity:0;pointer-events:none;transition:opacity .18s}
@@ -103,9 +106,14 @@ button,input,select,textarea{font:inherit;color:inherit}
 .modal-f{display:flex;gap:8px;justify-content:flex-end;padding:12px 18px;border-top:1px solid var(--line);flex-wrap:wrap}
 .btn{border:1px solid var(--line);background:var(--panel-2);padding:8px 16px;border-radius:10px;cursor:pointer;font-weight:500;display:inline-flex;align-items:center;gap:6px}
 .btn:hover{background:var(--hover)}
-.btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
-.btn.pri:hover{background:var(--pri-2)}
-.btn.danger{color:var(--danger)}
+.btn.pri{background:var(--pri-fill);border-color:var(--pri-fill);color:var(--on-pri)}
+.btn.pri:hover{background:var(--pri-fill-2);border-color:var(--pri-fill-2)}
+.btn.pri svg{color:var(--on-pri)}
+/* red text only on plain buttons; filled buttons always keep readable text */
+.btn.danger:not(.pri){color:var(--danger)}
+.btn:focus-visible,.ib:focus-visible,.mitem:focus-visible,.seg button:focus-visible{outline:2px solid var(--pri);outline-offset:1px}
+.modal a,.drawer a{color:var(--pri-text)}
+.btn:disabled{opacity:.5;cursor:default}
 .btn.sm{padding:5px 10px;font-size:13px}
 .field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
 .field>span{font-size:12px;color:var(--txt-2);font-weight:600}
@@ -122,7 +130,7 @@ input[type=range]{accent-color:var(--pri)}
 .card:hover{border-color:var(--pri)}
 .card b{font-size:14px}
 .card small{color:var(--txt-2);font-size:12px}
-.settings h4{margin:18px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--pri)}
+.settings h4{margin:18px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--pri-text)}
 .settings h4:first-child{margin-top:0}
 .sw{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;cursor:pointer}
 .theme-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
