@@ -397,5 +397,5 @@ Footnotes work too.[^1]
 [^1]: This is a footnote.
 `;
 
-  return { themes, codeThemes, fonts, templates, cheat, welcome, version: '1.0.1' };
+  return { themes, codeThemes, fonts, templates, cheat, welcome, version: '1.0.2' };
 })();

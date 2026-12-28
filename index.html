@@ -8,6 +8,10 @@
 <meta name="theme-color" content="#0d47be">
 <meta name="author" content="BYK">
 <link rel="manifest" href="manifest.webmanifest">
+<script>
+/* Set light or dark before the page draws, so the window title bar matches from the start */
+(function(){try{var s=JSON.parse(localStorage.getItem('markly.settings')||'{}'),t=s.appTheme||'auto';var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.appTheme=d?'dark':'light';var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#161c26':'#0d47be';}catch(e){}})();
+</script>
 <link rel="icon" href="icons/favicon.ico" sizes="32x32">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
