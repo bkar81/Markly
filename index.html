@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Markly</title>
+<meta name="description" content="Markly - offline Markdown editor and live viewer">
+<meta name="theme-color" content="#0d47be">
+<meta name="author" content="BYK">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Markly">
+<link rel="stylesheet" href="lib/fonts/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/preview.css">
+<link rel="stylesheet" id="hljsTheme" href="lib/hljs/github.css">
+<style id="pageStyle"></style>
+<style id="customCss"></style>
+<style id="userFonts"></style>
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <button class="ib" id="btnMenu" title="Menu" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+    <img src="icons/favicon-32.png" class="logo" alt="" width="22" height="22">
+    <nav id="tabs" role="tablist" aria-label="Documents"></nav>
+    <button class="ib" id="btnNewTab" title="New document (Alt+N)" aria-label="New document"><svg><use href="#i-plus"/></svg></button>
+    <div class="seg" id="modeSeg" role="group" aria-label="View mode">
+      <button data-mode="edit" title="Edit (Ctrl+Alt+1)"><svg><use href="#i-pencil"/></svg><span>Edit</span></button>
+      <button data-mode="split" class="split-only" title="Split (Ctrl+Alt+2)"><svg><use href="#i-columns-2"/></svg><span>Split</span></button>
+      <button data-mode="preview" title="Preview (Ctrl+Alt+3)"><svg><use href="#i-eye"/></svg><span>Preview</span></button>
+    </div>
+    <div class="desk-actions">
+      <button class="ib" id="btnOpen" title="Open file (Ctrl+O)" aria-label="Open"><svg><use href="#i-folder-open"/></svg></button>
+      <button class="ib" id="btnExport" title="Export" aria-label="Export"><svg><use href="#i-download"/></svg></button>
+      <button class="ib" id="btnShare" title="Share link" aria-label="Share link"><svg><use href="#i-share-2"/></svg></button>
+      <button class="ib" id="btnTheme" title="Light / dark" aria-label="Light or dark"><svg><use href="#i-moon"/></svg></button>
+    </div>
+  </header>
+  <div id="toolbar" role="toolbar" aria-label="Formatting"></div>
+  <main id="workspace" class="mode-split">
+    <section id="editorPane" aria-label="Editor"><div id="editor"></div></section>
+    <div id="divider" title="Drag to resize"></div>
+    <section id="previewPane" aria-label="Preview"><article id="preview" class="md-body"></article></section>
+  </main>
+  <footer id="statusbar">
+    <span id="stWords"></span><span id="stChars"></span><span id="stLines" class="hide-sm"></span><span id="stRead" class="hide-sm"></span>
+    <span class="grow"></span>
+    <label class="hide-sm chk"><input type="checkbox" id="stSync" checked> Sync scroll</label>
+    <span id="stSaved">Saved</span>
+  </footer>
+</div>
+
+<div id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-panel" role="menu">
+    <div class="drawer-head"><img src="icons/icon-192.png" alt="" width="40" height="40"><div><b>Markly</b><small>Offline Markdown editor</small></div></div>
+    <div id="menuList"></div>
+  </div>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="dropHint"><div>Drop files to open them</div></div>
+<input type="file" id="fileInput" multiple hidden>
+
+<script src="js/icons.js"></script>
+<script src="lib/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/render.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/io.js"></script>
+<script src="js/compare.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

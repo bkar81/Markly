@@ -1,0 +1,8 @@
+Copyright (c) 2026 BYK. All Rights Reserved.
+
+No part of Markly's own code (index.html, css/, js/, icons/, sw.js, manifest.webmanifest, tools/)
+may be copied, modified, published or distributed without written permission from the author.
+For permission requests, contact bkar.dev@gmail.com.
+
+Third-party libraries and fonts in lib/ are not covered by this notice. Each keeps its own
+open-source licence; the licence texts are in the LICENSES/ folder.

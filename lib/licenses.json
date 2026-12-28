@@ -1,0 +1,386 @@
+[
+ {
+  "name": "@codemirror/autocomplete",
+  "version": "6.20.4",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/commands",
+  "version": "6.11.2",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/lang-markdown",
+  "version": "6.5.3",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/language",
+  "version": "6.13.1",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/search",
+  "version": "6.7.3",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/state",
+  "version": "6.7.6",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@codemirror/view",
+  "version": "6.44.5",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "@lezer/highlight",
+  "version": "1.2.5",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "d3",
+  "version": "7.9.2",
+  "license": "ISC",
+  "url": "https://d3js.org"
+ },
+ {
+  "name": "diff",
+  "version": "10.0.1",
+  "license": "BSD-3-Clause",
+  "url": ""
+ },
+ {
+  "name": "docx",
+  "version": "9.21.0",
+  "license": "MIT",
+  "url": "https://docx.js.org"
+ },
+ {
+  "name": "dompurify",
+  "version": "3.5.2",
+  "license": "(MPL-2.0 OR Apache-2.0)",
+  "url": "https://github.com/cure53/DOMPurify"
+ },
+ {
+  "name": "highlight.js",
+  "version": "11.13.0",
+  "license": "BSD-3-Clause",
+  "url": "https://highlightjs.org/"
+ },
+ {
+  "name": "html-to-image",
+  "version": "2.3.53",
+  "license": "MIT",
+  "url": "https://github.com/bubkoo/html-to-image"
+ },
+ {
+  "name": "html2pdf.js",
+  "version": "0.14.0",
+  "license": "MIT",
+  "url": "https://ekoopmans.github.io/html2pdf.js/"
+ },
+ {
+  "name": "jszip",
+  "version": "3.10.2",
+  "license": "(MIT OR GPL-3.0-or-later)",
+  "url": ""
+ },
+ {
+  "name": "katex",
+  "version": "0.19.4",
+  "license": "MIT",
+  "url": "https://katex.org"
+ },
+ {
+  "name": "lucide-static",
+  "version": "1.96.0",
+  "license": "ISC",
+  "url": "https://lucide.dev"
+ },
+ {
+  "name": "lz-string",
+  "version": "1.5.0",
+  "license": "MIT",
+  "url": "http://pieroxy.net/blog/pages/lz-string/index.html"
+ },
+ {
+  "name": "mammoth",
+  "version": "1.13.1",
+  "license": "BSD-2-Clause",
+  "url": ""
+ },
+ {
+  "name": "markdown-it",
+  "version": "15.2.2",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-abbr",
+  "version": "2.0.2",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-anchor",
+  "version": "10.1.1",
+  "license": "Unlicense",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-container",
+  "version": "4.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-deflist",
+  "version": "4.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-emoji",
+  "version": "3.1.1",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-footnote",
+  "version": "4.2.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-ins",
+  "version": "4.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-mark",
+  "version": "4.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-sub",
+  "version": "2.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-sup",
+  "version": "2.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "markdown-it-task-lists",
+  "version": "2.1.1",
+  "license": "ISC",
+  "url": "https://github.com/revin/markdown-it-task-lists"
+ },
+ {
+  "name": "markmap-lib",
+  "version": "0.18.13",
+  "license": "MIT",
+  "url": "https://github.com/markmap/markmap/packages/markmap-lib"
+ },
+ {
+  "name": "markmap-view",
+  "version": "0.18.13",
+  "license": "MIT",
+  "url": "https://github.com/markmap/markmap/packages/markmap-view"
+ },
+ {
+  "name": "mermaid",
+  "version": "13.0.0",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "pdfjs-dist",
+  "version": "6.5.438",
+  "license": "Apache-2.0",
+  "url": "https://mozilla.github.io/pdf.js/"
+ },
+ {
+  "name": "pptxgenjs",
+  "version": "4.0.1",
+  "license": "MIT",
+  "url": "https://gitbrent.github.io/PptxGenJS/"
+ },
+ {
+  "name": "turndown",
+  "version": "7.2.5",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "turndown-plugin-gfm",
+  "version": "1.0.2",
+  "license": "MIT",
+  "url": ""
+ },
+ {
+  "name": "unicode-emoji-json",
+  "version": "0.9.0",
+  "license": "MIT",
+  "url": "https://github.com/muan/unicode-emoji-json"
+ },
+ {
+  "name": "xlsx",
+  "version": "0.18.5",
+  "license": "Apache-2.0",
+  "url": "https://sheetjs.com/"
+ },
+ {
+  "name": "Inter (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Roboto (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Open Sans (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Lato (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Nunito (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Poppins (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Montserrat (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "IBM Plex Sans (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Atkinson Hyperlegible (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Merriweather (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Lora (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Source Serif 4 (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Playfair Display (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Noto Serif (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "PT Serif (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "EB Garamond (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Noto Sans Tamil (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Caveat (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Comic Neue (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Fira Code (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "JetBrains Mono (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "Source Code Pro (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ },
+ {
+  "name": "IBM Plex Mono (font)",
+  "version": "",
+  "license": "OFL-1.1",
+  "url": ""
+ }
+]
